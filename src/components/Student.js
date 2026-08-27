@@ -29,6 +29,10 @@ const Student = () => {
             <p>{students.course}</p>
         </div>
       ))}
+
+
+      <h1>serome</h1>
+      <h2>divine</h2>
     </div>
   )
 }
